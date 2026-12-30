@@ -1,0 +1,5 @@
+1. [Kinder Россия](https://www.kinder.com/ru/ru/kinder-surprise)
+2. [Evan-Amos, Big Mac hamburger, public domain](https://commons.wikimedia.org/wiki/File:Big_Mac_hamburger.jpg)
+3. [Магнит, Coca-Cola 2 л](https://magnit.ru/product/3050470003-napitok_coca_cola_2l)
+4. [Jorge Simonet, Sala de cine](https://commons.wikimedia.org/wiki/File:Sala_de_cine.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+5. [Justin14, iPhone 4 Mock No Shadow PSD](https://commons.wikimedia.org/wiki/File:IPhone_4_Mock_No_Shadow_PSD.png) — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
